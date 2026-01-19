@@ -1,0 +1,100 @@
+[
+  {
+    "code": "AC001",
+    "name": "Living Room Air Conditioner",
+    "watts": 2500,
+    "category": "High-Load",
+    "type": "VARIABLE"
+  },
+  {
+    "code": "AC002",
+    "name": "Bedroom Air Conditioner",
+    "watts": 1800,
+    "category": "High-Load",
+    "type": "VARIABLE"
+  },
+  {
+    "code": "HEAT001",
+    "name": "Water Heater",
+    "watts": 3000,
+    "category": "High-Load",
+    "type": "CONSTANT"
+  },
+  {
+    "code": "FRIDGE001",
+    "name": "Refrigerator",
+    "watts": 150,
+    "category": "Critical",
+    "type": "CONSTANT"
+  },
+  {
+    "code": "WASH001",
+    "name": "Washing Machine",
+    "watts": 500,
+    "category": "Low-Load",
+    "type": "VARIABLE"
+  },
+  {
+    "code": "TV001",
+    "name": "Smart TV 55 inch",
+    "watts": 120,
+    "category": "Low-Load",
+    "type": "CONSTANT"
+  },
+  {
+    "code": "PC001",
+    "name": "Desktop Computer",
+    "watts": 400,
+    "category": "Low-Load",
+    "type": "CONSTANT"
+  },
+  {
+    "code": "LIGHT001",
+    "name": "Living Room Lights",
+    "watts": 60,
+    "category": "Low-Load",
+    "type": "CONSTANT"
+  },
+  {
+    "code": "LIGHT002",
+    "name": "Bedroom Lights",
+    "watts": 40,
+    "category": "Low-Load",
+    "type": "CONSTANT"
+  },
+  {
+    "code": "FAN001",
+    "name": "Ceiling Fan",
+    "watts": 75,
+    "category": "Low-Load",
+    "type": "VARIABLE"
+  },
+  {
+    "code": "KETTLE001",
+    "name": "Electric Kettle",
+    "watts": 1500,
+    "category": "Low-Load",
+    "type": "CONSTANT"
+  },
+  {
+    "code": "MICRO001",
+    "name": "Microwave Oven",
+    "watts": 1000,
+    "category": "Low-Load",
+    "type": "CONSTANT"
+  },
+  {
+    "code": "ROUTER001",
+    "name": "WiFi Router",
+    "watts": 10,
+    "category": "Critical",
+    "type": "CONSTANT"
+  },
+  {
+    "code": "CHARGE001",
+    "name": "Phone Charger",
+    "watts": 20,
+    "category": "Low-Load",
+    "type": "CONSTANT"
+  }
+]
